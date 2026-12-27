@@ -1,0 +1,3 @@
+setting,cv_train_acc,cv_val_acc,cv_val_acc_std,cv_val_recall,cv_val_f1,cv_val_auc,train_acc,test_acc,test_precision,test_recall,test_f1,test_auc,epochs
+Standardised,0.884,0.835,0.014,0.792,0.814,0.905,0.893,0.869,0.812,0.929,0.867,0.952,100
+Raw (unscaled),0.802,0.773,0.054,0.702,0.737,0.841,0.847,0.869,0.833,0.893,0.862,0.959,100

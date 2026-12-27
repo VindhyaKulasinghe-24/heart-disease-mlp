@@ -1,0 +1,6 @@
+class,precision,recall,f1-score,support
+No disease,0.967,0.879,0.921,33.0
+Disease,0.871,0.964,0.915,28.0
+accuracy,0.918,0.918,0.918,0.918
+macro avg,0.919,0.922,0.918,61.0
+weighted avg,0.923,0.918,0.918,61.0

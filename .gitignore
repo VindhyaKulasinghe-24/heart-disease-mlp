@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+heart_disease.csv
+outputs/run_log.txt
+
+# Report files carry personal details; they are submitted separately
+Project_Report.docx
+Project_Report.pdf
+~$*

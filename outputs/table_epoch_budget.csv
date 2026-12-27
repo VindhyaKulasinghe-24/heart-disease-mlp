@@ -1,0 +1,11 @@
+max_epochs,setting,cv_train_acc,cv_val_acc,cv_val_f1,cv_val_auc
+25,Standardised,0.835,0.81,0.791,0.889
+25,Raw (unscaled),0.583,0.558,0.48,0.56
+50,Standardised,0.858,0.818,0.798,0.902
+50,Raw (unscaled),0.731,0.719,0.678,0.772
+100,Standardised,0.884,0.835,0.814,0.905
+100,Raw (unscaled),0.802,0.773,0.737,0.841
+200,Standardised,0.899,0.818,0.803,0.897
+200,Raw (unscaled),0.86,0.814,0.79,0.874
+500,Standardised,0.951,0.768,0.743,0.864
+500,Raw (unscaled),0.824,0.793,0.785,0.875

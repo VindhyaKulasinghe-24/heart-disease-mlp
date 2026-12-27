@@ -1,0 +1,14 @@
+feature,type,missing,unique_values
+age,continuous,0,41
+sex,binary,0,2
+cp,nominal,0,4
+trestbps,continuous,0,50
+chol,continuous,0,152
+fbs,binary,0,2
+restecg,nominal,0,3
+thalach,continuous,0,91
+exang,binary,0,2
+oldpeak,continuous,0,40
+slope,nominal,0,3
+ca,discrete count (0-3),4,4
+thal,nominal,2,3
